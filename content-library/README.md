@@ -13,4 +13,5 @@ Internal lookback shelf for content-creation workflows, formats, and recipes we 
 
 | Date | Card | Topic | Status |
 |---|---|---|---|
+| 2026-12-19 | [Five-step script: Problem, Motivator, Lesson, Personality, CTA](sources/2026-12-19-itsruiz-jr-five-step-script.md) | Short-form script structure reel (@itsruiz.jr), with overlap vs new comparison | shelved |
 | 2026-09-29 | [Opus 5.5 $0 launch videos](sources/2026-09-29-twoclipping-opus-launch-videos.md) | Code-rendered product launch films (Claude Code + Playwright + ffmpeg) | shelved |
